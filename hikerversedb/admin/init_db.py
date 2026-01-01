@@ -6,7 +6,7 @@ import datetime
 from sqlalchemy import text
 
 from hikerservespacecraft.spacecraft_constructor import get_initial_spacecraft
-from hikerservespacecraft.utils.serialization import serialize
+from hikerservespacecraft.utils.ser import serialize
 from hikerverseapiserver.core.hash import get_password_hash
 from hikerverseapiserver.dependencies import get_db
 from hikerversedb import models
